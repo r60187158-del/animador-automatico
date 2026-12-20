@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-20T14:47:54",
+ "quando": "2026-12-20T15:04:05",
  "google": "ok",
- "cloudflare": "erro: HTTP 403: {\"success\":false,\"errors\":[{\"code\":10000,\"message\":\"This bearer token type is no longer supported. Use an API token instead.\"}],\"messages\":[],\"result\":null}\n",
+ "cloudflare": "erro: HTTP 400: {\"success\":false,\"errors\":[{\"code\":9106,\"message\":\"Authentication failed (status: 400)\"}],\"messages\":[],\"result\":null}\n",
  "instagram": "faltando"
 }
